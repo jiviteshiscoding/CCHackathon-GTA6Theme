@@ -1,10 +1,11 @@
 /* Background music with a mute button, used on both pages.
-   The song, assets/music.mp3, was composed for this site. If that file is missing, the button is hidden. */
+   The song is assets/music.mp3. If that file is missing, the button is hidden. */
 
 const track = new Audio();
 const musicButtons = [...document.querySelectorAll("[data-music]")];
 const LOUDNESS = 0.35;
 let musicWanted = localStorage.getItem("music") !== "off"; // remembers a mute
+let introPlaying = false;
 let waitingForClick = false;
 let fadeTimer;
 
@@ -35,10 +36,9 @@ function fadeTo(volume, done) {
 }
 
 async function startMusic() {
-  if (!musicWanted || document.hidden) return;
+  if (!musicWanted || introPlaying || document.hidden) return;
   try {
     await track.play();
-    waitingForClick = false;
     fadeTo(LOUDNESS);
   } catch {
     // Browsers block sound until the visitor clicks or presses a key
@@ -55,7 +55,7 @@ function stopMusic() {
 }
 
 function firstClick(event) {
-  if (!waitingForClick || event.target.closest?.("[data-music]")) return;
+  if (!waitingForClick || introPlaying || event.target.closest?.("[data-music]")) return;
   waitingForClick = false;
   startMusic();
 }
@@ -72,6 +72,9 @@ musicButtons.forEach((button) =>
   })
 );
 
+// The intro has its own sound, so the music waits for it (events come from intro.js)
+addEventListener("intro-start", () => { introPlaying = true; stopMusic(); });
+addEventListener("site-open", () => { introPlaying = false; startMusic(); });
 document.addEventListener("visibilitychange", () => (document.hidden ? stopMusic() : startMusic()));
 
 // Carry on from the same moment on the next page
@@ -83,4 +86,4 @@ track.addEventListener("error", () => musicButtons.forEach((button) => (button.h
 
 track.src = "assets/music.mp3";
 showMusicState();
-startMusic();
+if (!document.getElementById("intro")) startMusic(); // the registration page has no intro

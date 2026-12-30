@@ -9,7 +9,7 @@ Open `index.html` in a browser, or use the Live Server extension in VS Code.
 | File | What it does |
 | --- | --- |
 | `js/event.js` | All event details: name, date, rounds, prizes, schedule, FAQs. Edit this first. |
-| `js/intro.js` | Draws the opening night drive, then reveals the site through a star |
+| `js/intro.js` | Plays the intro video, then reveals the site through a star |
 | `js/shared.js` | Helpers and event details used by both pages |
 | `js/main.js` | Landing page: announcements, rounds and mini map, countdown |
 | `js/rail.js` | Side rail and its liquid highlight |
@@ -19,8 +19,9 @@ Open `index.html` in a browser, or use the Live Server extension in VS Code.
 | `js/vendor/motion.js` | Motion animation library, used by the files above |
 | `register.html`, `js/register.js` | Registration page: form checks and live crew pass |
 | `css/style.css` | All styling, in numbered sections |
-| `assets/music.mp3` | Original background track. If the file is missing, the music button is hidden. |
+| `assets/intro.mp4` | Intro video. Replace it with another file of the same name to change the intro. |
+| `assets/music.mp3` | Original background track, made for this project. If the file is missing, the music button is hidden. |
 
 ## Credits
-Artwork, animated intro and music are original, made for this project. Fonts: Anybody and Instrument Sans (SIL Open Font License). Animation library: [Motion](https://motion.dev) (MIT License).
-Practice project. Not affiliated with Rockstar Games or Take-Two Interactive.
+City, map and palm artwork made for this project. Fonts: Anybody and Instrument Sans (SIL Open Font License). Animation library: [Motion](https://motion.dev) (MIT License).
+Practice project. Not affiliated with Rockstar Games or Take-Two Interactive. The intro clip belongs to its owners.
