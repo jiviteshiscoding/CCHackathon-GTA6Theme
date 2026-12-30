@@ -1,0 +1,7 @@
+# Kept off GitHub: these belong to their owners
+assets/intro.mp4
+assets/music.mp3
+
+.vercel
+.DS_Store
+Thumbs.db

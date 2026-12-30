@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Register a crew | Coding Club RSCOE</title>
+  <meta name="description" content="Register your crew for the Coding Club RSCOE coding event.">
+  <meta name="theme-color" content="#140c20">
+  <link rel="icon" href="assets/club-logo.jpg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="reg">
+    <!-- Left: the form -->
+    <div class="reg-main">
+      <!-- #top opens the site without replaying the intro -->
+      <header class="reg-top">
+        <a class="brand" href="index.html#top"><img src="assets/club-logo.jpg" alt="Coding Club RSCOE" width="44" height="44"></a>
+        <span class="reg-tools">
+          <button type="button" class="btn btn-dark" data-music><i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Music</span></button>
+          <a class="btn btn-dark" href="index.html#top">Back to the event</a>
+        </span>
+      </header>
+
+      <form id="crewForm" novalidate>
+        <h1>Register a crew</h1>
+        <p class="form-note" id="formNote"></p>
+        <label for="crewName">Crew name</label>
+        <input id="crewName" name="crewName" maxlength="24" required autocomplete="off">
+        <p class="error" id="crewName-error"></p>
+        <label for="leader">Crew leader</label>
+        <input id="leader" name="leader" maxlength="40" required autocomplete="name">
+        <p class="error" id="leader-error"></p>
+        <label for="email">Leader's email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <p class="error" id="email-error"></p>
+        <fieldset>
+          <legend>Crew size</legend>
+          <label><input type="radio" name="size" value="2" checked><span>2</span></label>
+          <label><input type="radio" name="size" value="3"><span>3</span></label>
+          <label><input type="radio" name="size" value="4"><span>4</span></label>
+        </fieldset>
+        <button class="btn btn-main" type="submit" id="crewSubmit">Register crew</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+
+    <!-- Right: crew pass that fills in while you type -->
+    <div class="reg-art">
+      <div class="reg-sky" aria-hidden="true"></div>
+      <img class="reg-palms" src="assets/palms.webp" alt="">
+      <div class="pass" role="group" aria-label="Crew pass preview">
+        <div class="pass-art"></div>
+        <div class="pass-body">
+          <p data-event="name"></p>
+          <strong id="passCrew">Your crew</strong>
+          <dl>
+            <div><dt>Leader</dt><dd id="passLeader">Not set</dd></div>
+            <div><dt>Crew size</dt><dd id="passSize">2</dd></div>
+            <div><dt>Date</dt><dd id="passDate"></dd></div>
+          </dl>
+        </div>
+        <span class="pass-stamp" id="passStamp" hidden></span>
+      </div>
+      <p class="reg-venue" data-event="venue"></p>
+    </div>
+  </main>
+
+  <footer>
+      <p class="credit">Made by Jivitesh Falak</p>
+      <p>© 2026 Jivitesh Falak. All rights reserved. This copyright covers the website only.</p>
+  </footer>
+
+  <script src="js/event.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/register.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>
