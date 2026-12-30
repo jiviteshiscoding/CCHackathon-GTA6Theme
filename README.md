@@ -5,7 +5,7 @@ A GTA-inspired landing page for a Coding Club RSCOE event. Plain HTML, CSS and J
 ## Run it
 Open `index.html` in a browser, or use the Live Server extension in VS Code.
 
-The intro video and background song are not in this repository. Add your own as `assets/intro.mp4` and `assets/music.mp3`; without them the site opens straight away and hides those buttons.
+The background song is not in this repository. Add your own as `assets/music.mp3`; without it the music button is hidden.
 
 ## Files
 | File | What it does |
