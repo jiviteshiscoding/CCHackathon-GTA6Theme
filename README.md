@@ -5,13 +5,11 @@ A GTA-inspired landing page for a Coding Club RSCOE event. Plain HTML, CSS and J
 ## Run it
 Open `index.html` in a browser, or use the Live Server extension in VS Code.
 
-The background song is not in this repository. Add your own as `assets/music.mp3`; without it the music button is hidden.
-
 ## Files
 | File | What it does |
 | --- | --- |
 | `js/event.js` | All event details: name, date, rounds, prizes, schedule, FAQs. Edit this first. |
-| `js/intro.js` | Plays the intro video, then reveals the site through a star |
+| `js/intro.js` | Draws the opening night drive, then reveals the site through a star |
 | `js/shared.js` | Helpers and event details used by both pages |
 | `js/main.js` | Landing page: announcements, rounds and mini map, countdown |
 | `js/rail.js` | Side rail and its liquid highlight |
@@ -21,9 +19,8 @@ The background song is not in this repository. Add your own as `assets/music.mp3
 | `js/vendor/motion.js` | Motion animation library, used by the files above |
 | `register.html`, `js/register.js` | Registration page: form checks and live crew pass |
 | `css/style.css` | All styling, in numbered sections |
-| `assets/intro.mp4` | Intro video. Replace it with another file of the same name to change the intro. |
-| `assets/music.mp3` | Background music. If the file is missing, the music button is hidden. |
+| `assets/music.mp3` | Original background track. If the file is missing, the music button is hidden. |
 
 ## Credits
-City, map and palm artwork made for this project. Fonts: Anybody and Instrument Sans (SIL Open Font License). Animation library: [Motion](https://motion.dev) (MIT License).
-Practice project. Not affiliated with Rockstar Games or Take-Two Interactive. The intro clip and the background song belong to their owners.
+Artwork, animated intro and music are original, made for this project. Fonts: Anybody and Instrument Sans (SIL Open Font License). Animation library: [Motion](https://motion.dev) (MIT License).
+Practice project. Not affiliated with Rockstar Games or Take-Two Interactive.

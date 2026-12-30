@@ -34,9 +34,9 @@
     </defs>
   </svg>
 
-  <!-- 1. Intro video -->
-  <div id="intro" class="intro" role="dialog" aria-label="Intro video">
-    <video id="introVideo" src="assets/intro.mp4" playsinline preload="auto"></video>
+  <!-- 1. Intro, drawn by js/intro.js -->
+  <div id="intro" class="intro" role="dialog" aria-label="Intro">
+    <canvas id="introCanvas" aria-hidden="true"></canvas>
     <div class="intro-controls">
       <button type="button" class="btn btn-glass" id="introSound" hidden>Turn sound on</button>
       <button type="button" class="btn btn-glass" id="introSkip">Skip intro</button>
@@ -58,7 +58,7 @@
       <a href="register.html" data-section="register"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ticket"/></svg><span>Register</span></a>
       <div class="rail-tools">
         <button type="button" data-music><i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Music</span></button>
-        <button type="button" class="rail-replay" data-replay aria-label="Replay the intro video"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span>Intro</span></button>
+        <button type="button" class="rail-replay" data-replay aria-label="Replay the intro"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg><span>Intro</span></button>
       </div>
     </nav>
 
